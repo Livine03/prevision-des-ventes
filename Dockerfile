@@ -5,7 +5,7 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install -r requirements.txt
 
-COPY model_sarima.pkl .
+
 COPY main.py .
 
 EXPOSE 8000
